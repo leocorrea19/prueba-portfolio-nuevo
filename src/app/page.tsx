@@ -12,7 +12,7 @@ export default function Home() {
     <main className="flex-1">
       {/* Hero Section */}
       <section className="w-full py-20 md:py-32 lg:py-40 bg-primary/5">
-        <div className="container mx-auto px-6 lg:px-12 xl:px-20 max-w-8xl">
+        <div className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16 items-center">
             <div className="space-y-4">
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline text-primary">

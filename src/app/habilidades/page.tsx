@@ -16,7 +16,7 @@ const techStack = {
 
 export default function SkillsPage() {
   return (
-    <main className="container mx-auto max-w-6xl px-4 py-16 sm:py-24 lg:py-32">
+    <main className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32">
       <div className="text-center mb-16">
         {/* Tech Stack Section */}
         <div>

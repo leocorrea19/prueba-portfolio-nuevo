@@ -7,8 +7,8 @@ export default function Footer() {
 
   return (
     <footer className="bg-secondary/50 border-t">
-      <div className="container mx-auto py-8 px-6 lg:px-12 xl:px-20 max-w-6xl">
-        <div className="flex flex-col items-center justify-between md:flex-row">
+      <div className="container mx-auto max-w-6xl py-8 px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-center justify-between md:flex-row gap-4">
           <p className="text-sm text-muted-foreground mb-4 md:mb-0">
             &copy; {currentYear} Correa Leonel Javier.
           </p>

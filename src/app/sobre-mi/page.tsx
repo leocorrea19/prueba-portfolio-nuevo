@@ -5,15 +5,14 @@ import Link from 'next/link';
 
 export default function AboutPage() {
   return (
-    <main className="container mx-auto max-w-5xl px-4 py-16 sm:py-24 lg:py-32">
-      <div className="text-center">
+    <main className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32">
+      <div className="text-center mb-12">
         <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl lg:text-6xl font-headline">
           Sobre Mí
         </h1>
       </div>
-      <section className="w-full py-20 md:py-5 lg:py-5">
-        <div className="container px-4 md:px-6">
-          <Card className="max-w-4xl mx-auto shadow-lg hover:shadow-xl transition-shadow duration-300 border-2">
+      <div className="max-w-4xl mx-auto">
+        <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 border-2">
             <CardHeader className="flex flex-row items-center justify-between">
               <CardTitle className="text-3xl font-headline text-primary">Hola, soy Leonel.</CardTitle>
               <Button asChild size="lg" className="font-semibold">
@@ -41,7 +40,6 @@ export default function AboutPage() {
             </CardContent>
           </Card>
         </div>
-      </section>
 
       {/* <div className="text-center mt-20">
         <Button asChild size="lg" className="font-semibold">
