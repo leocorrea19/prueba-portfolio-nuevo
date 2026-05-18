@@ -7,8 +7,8 @@ export default function ContactPage() {
   const professionalEmail = "leoneljaviercorrea.19@gmail.com";
 
   return (
-    <main className="container mx-auto max-w-3xl px-4 py-16 sm:py-24 lg:py-32 flex items-center justify-center min-h-[calc(100vh-14rem)]">
-      <div className="w-full">
+    <main className="container mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32 flex flex-col justify-center min-h-[calc(100vh-14rem)]">
+      <div className="max-w-3xl mx-auto w-full">
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl lg:text-6xl font-headline">
             Hablemos

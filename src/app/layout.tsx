@@ -5,7 +5,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'Leonel Correa Portfolio',
+  title: 'Portfolio | Leonel J. Correa',
   description: 'Portfolio de desarrollador de software freelance de Leonel J. Correa.',
 };
 
